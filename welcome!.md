@@ -1,4 +1,4 @@
+Hello there and thank you for using **Aditi**! ![](http://orig07.deviantart.net/3d65/f/2014/213/2/8/tiny_pink_heart_by_adrienneroseart-d7t7py5.png)
+> Aditi is a reflex package specially designed with new players of Lusternia in mind, as evidenced by the easy-to-use nature of its triggers and aliases. Newbies won't have to worry about getting the hang of hunting and influencing because Aditi will make it a breeze, no matter their class or affiliation.
 
-***
-Hello there and thank you for using Aditi! ![](http://orig07.deviantart.net/3d65/f/2014/213/2/8/tiny_pink_heart_by_adrienneroseart-d7t7py5.png)
-> Aditi was specially designed with new players of Lusternia in mind; its features are both little and big, meant to help ease the way into the vast and sometimes overwhelming world of Lusternia. Suggestions, bugs/issues and all other forms of feedback are very welcome and can be submitted at : < blahblahblah >. 
+> Suggestions, bugs/issues and all other forms of feedback are very welcome and can be submitted to my personal email address, rekkingriah@gmail.com. I can also be reached in Lusternia via tells and/or messages sent to my main character, Yarou n'Lochli. You can usually expect prompt replies because I have no life, hahahahaha.
